@@ -74,20 +74,6 @@ python report_final.py
 
 新运行的模型位于 `models/`，验证日志和最终测试报告位于 `reports/`。以 `reports/final/test_metrics.json` 和 `test_summary.tsv` 为准。运行脚本可能覆盖对应训练产物，从头复现请使用新的项目副本。报告脚本中的错例点评针对原冻结实验，新实验应根据实际预测重新分析。不同软硬件上的训练数值可能波动。
 
-## 公开仓库
-
-在 GitHub 创建自己的空仓库，然后在解压后的项目根目录运行以下命令。将最后第二条命令中的地址替换为该仓库的 HTTPS 地址。
-
-```text
-git init -b main
-git add .
-git commit -m "Add sentiment classification experiments"
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-git push -u origin main
-```
-
-课程论文正文应填写可公开访问的实际仓库链接。这个源码包包含实验脚本、依赖、汇总指标和图表。原始数据、训练模型和完整运行日志默认被 `.gitignore` 排除，避免把大文件直接提交到 GitHub。按照上面的下载和运行步骤，可以在本地重新生成这些目录。
-
 ## 许可证
 
 本项目使用 MIT License，详见 `LICENSE`。
