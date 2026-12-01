@@ -1,0 +1,10 @@
+.venv/
+.conda-env*/
+.conda-pkgs/
+.downloads/
+.tmp/
+__pycache__/
+*.py[cod]
+data/
+models/
+reports/
