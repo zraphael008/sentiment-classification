@@ -73,8 +73,3 @@ python report_final.py
 ```
 
 新运行的模型位于 `models/`，验证日志和最终测试报告位于 `reports/`。以 `reports/final/test_metrics.json` 和 `test_summary.tsv` 为准。运行脚本可能覆盖对应训练产物，从头复现请使用新的项目副本。报告脚本中的错例点评针对原冻结实验，新实验应根据实际预测重新分析。不同软硬件上的训练数值可能波动。
-
-## 许可证
-
-本项目使用 MIT License，详见 `LICENSE`。
-
